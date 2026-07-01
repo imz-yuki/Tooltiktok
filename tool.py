@@ -20,13 +20,13 @@ import json
 init(autoreset=True)
 
 # ==================== CẤU HÌNH ====================
-VIDEO_URL = "https://www.tiktok.com/@username/video/1234567890"  # Thay link video của bạn
-THREADS = 50          # Số luồng chạy
+VIDEO_URL = "https://vt.tiktok.com/ZSCmx3Fvc/"  # Thay link video của bạn
+THREADS = 500          # Số luồng chạy
 VIEWS_PER_THREAD = 20 # Số view mỗi luồng
 DELAY_MIN = 0.3       # Giây chờ tối thiểu
 DELAY_MAX = 1.0       # Giây chờ tối đa
 USE_PROXY = False     # Bật proxy nếu có
-PROXY_FILE = "proxies.txt"  # File chứa danh sách proxy (ip:port)
+PROXY_FILE = "proxies-1.txt"  # File chứa danh sách proxy (ip:port)
 
 # ==================== BIẾN TOÀN CỤC ====================
 success_count = 0
